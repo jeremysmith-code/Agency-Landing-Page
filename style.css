@@ -1,0 +1,258 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: auto;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+ul li {
+  text-decoration: none;
+}
+
+nav img {
+  padding: 70px;
+}
+
+nav ul {
+  list-style: none;
+  color: white;
+  padding: 70px;
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+}
+
+nav ul li:last-child {
+  background-color: white;
+  padding: 10px 30px;
+  border-radius: 25px;
+}
+
+div#hero {
+  height: 100vh;
+  background-image: url(image-header.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+#hero img {
+  width: 50px;
+  height: auto;
+  margin-top: 350px;
+}
+
+.head h1 {
+  position: absolute;
+  bottom: 500px;
+  left: 380px;
+  font-family: "Young Serif", sans-serif;
+  font-size: 120px;
+  padding-top: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+h2 {
+  font-family: "Young Serif", sans-serif;
+}
+
+.sellouts img {
+  width: 100%;
+  height: 100%;
+}
+
+#transform,
+#standout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+#transform > #section1 {
+  display: grid;
+  align-items: center;
+  font-family: "Geist", sans-serif;
+  background-color: #fffbf8;
+  padding-inline: 150px;
+}
+
+#section1,
+#section2 p {
+  opacity: 0.7;
+}
+
+#section1,
+#section2 h2 {
+  opacity: 0.8;
+}
+
+#standout > #section2 {
+  display: grid;
+  align-items: center;
+  padding-inline: 150px;
+  font-family: "Geist", sans-serif;
+  background-color: #fffbf8;
+}
+
+#standouts > img,
+#section2 {
+  flex: 1;
+}
+
+div.design-photography {
+  display: flex;
+  width: 100%;
+  text-align: center;
+  color: #22594f;
+}
+
+.design-photography p {
+  font-family: "Geist", sans-serif;
+  padding: 30px;
+  flex: 1;
+}
+
+#graphic-design {
+  background-image: url(image-graphic-design.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 80vh;
+  display: grid;
+  align-items: end;
+  grid-template-rows: 1fr;
+  padding-inline: 100px;
+}
+
+#photography {
+  background-image: url(image-photography.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 80vh;
+  display: grid;
+  align-items: end;
+  grid-template-rows: 1fr;
+  padding-inline: 100px;
+}
+
+.testimonials {
+  background-color: #fffbf8;
+  padding: 40px;
+  padding-block: 165px;
+}
+
+.testimonials h1 {
+  font-family: "Young Serif", sans-serif;
+  font-size: 35px;
+  opacity: 0.5;
+  text-align: center;
+  padding-bottom: 95px;
+  text-transform: uppercase;
+}
+
+#emily,
+#thomas,
+#jennie {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.comments {
+  font-family: "Geist", sans-serif;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: calc(4cm);
+  display: flex;
+  justify-content: space-around;
+}
+
+.comments p {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  opacity: 0.7;
+  padding: 50px;
+}
+
+#names {
+  font-family: "Young Serif", sans-serif;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  opacity: 0.8;
+  display: flex;
+  justify-content: space-around;
+}
+
+#roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  opacity: 0.5;
+  display: flex;
+  justify-content: space-around;
+}
+
+.comments img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.images img {
+  width: 423px;
+}
+
+footer {
+  background-color: #90d4c5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+footer img {
+  width: 200px;
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+
+#more a {
+  text-decoration: none;
+  color: #2d7464;
+  padding: 30px;
+}
+
+#medialinks {
+  padding-block: 40px;
+  display: flex;
+  justify-content: center;
+}
+#medialinks img {
+  width: 40px;
+  height: 40px;
+  gap: 20px;
+}
